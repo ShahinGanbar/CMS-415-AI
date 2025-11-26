@@ -28,10 +28,4 @@ python -m HW2.tests
 -   **Depth-Limited:** For m > 3.
 -   **Ordering:** Prioritizes center moves.
 
-## Report
 
-### 3x3 (k=3)
-Alpha-Beta is much faster than Minimax (~18k vs ~550k nodes) but makes the same moves.
-
-### 4x4 (k=3)
-Move ordering helps significantly. At depth 6, it reduces nodes from ~500k to ~80k.
